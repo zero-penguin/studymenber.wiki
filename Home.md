@@ -128,26 +128,6 @@ https://www.canva.com/design/DAFqBX-FRbk/iXgDIiuukG76bhCbMh9R9w/view?utm_content
 | いいね機能     | ログインユーザーはいいねする事が出来る（現状では実装経験が浅いためほぼ未定）                   |7日|
 | 投稿検索機能        | 投稿された作品を、ユーザー名もしくはタイトルで検索をかけることが出来る。|１日|
 
-# 画面設計図<br>
-![ui drawio](https://github.com/zero-penguin/original_site/assets/128264947/e8b9e880-62e9-4b0e-b574-6e68ea872e91)
-<br>
-
-# 画面遷移図<br>
-
-![flowchart drawio](https://github.com/zero-penguin/original_site/assets/128264947/4c5afa5f-e1ac-4e4f-bd5c-c85700f2da35)
-<br>
-
-# ER図<br>
-
-![ER_ForOriginalsite](https://github.com/zero-penguin/original_site/assets/128264947/30178eb8-cd03-4d71-a17f-6428d404c882)
-<br>
-
-# データ設計書<br>
-
-データベース形式：RDBM
-<br>
-
-**テーブル名: User**
 
 
 
