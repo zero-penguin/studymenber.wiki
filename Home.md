@@ -129,6 +129,19 @@ https://www.canva.com/design/DAFqBX-FRbk/iXgDIiuukG76bhCbMh9R9w/view?utm_content
 | 投稿検索機能        | 投稿された作品を、ユーザー名もしくはタイトルで検索をかけることが出来る。|１日|
 
 
+<br>
+# 参考サイト
+
+- Djangoとvue.js（python to javascript）のデータ受け渡し
+https://output-zakki.com/django_vue_fetchapi/
+
+- Django+vue.jsのユーザー認識とCRUD機能（全４回）
+https://nmomos.com/tips/2019/07/17/django-vuejs-1/　
+
+- Django　単体によるいいね機能
+https://note.com/saito_pythonista/n/n6550f5c2a07b
+
+
 
 
 
